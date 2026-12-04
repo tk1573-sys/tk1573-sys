@@ -1,87 +1,105 @@
-<!-- Profile README for @tk1573-sys. Public claims are evidence-based; no phone number or private contact details. -->
+<!-- Profile README for @tk1573-sys. Public-safe version: phone number and private contact details intentionally omitted. -->
 <p align="center"><img src="assets/thamizh-hero.svg" alt="Thamizamudhan K — Data Engineering, Academia and Applied AI" width="100%" /></p>
-<p align="center"><a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><strong>Portfolio</strong></a> &nbsp;•&nbsp; <a href="https://github.com/tk1573-sys?tab=repositories"><strong>Repositories</strong></a> &nbsp;•&nbsp; <a href="https://github.com/tk1573-sys"><strong>GitHub Profile</strong></a></p>
+<p align="center">
+  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
+  <a href="https://github.com/tk1573-sys?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
 ---
 
 ## About
 
-I’m **Thamizamudhan K**, a data engineering professional moving into academia, with a growing research focus on applied AI. My work connects reliable data platforms, practical software development, and human-centred intelligent systems.
+I’m **Thamizamudhan K**, a Data Engineer and ETL Developer with **4.5+ years of enterprise experience at Tata Consultancy Services**, supporting the Qantas Airways account across Finance BI, Payments, Credit Card and Corporate domains. My work spans IBM DataStage, SQL, data warehousing, production operations, data quality and performance tuning.
 
-- **Professional background:** Data Engineer at Tata Consultancy Services, working across ETL, data warehousing, SQL and enterprise data workflows.
-- **Academic role:** Incoming **Assistant Professor — Computer Science Cluster**, School of Engineering, Dayananda Sagar University, Bengaluru (joining January 2027).
-- **Research:** Part-time PhD in Computer Science (Generative AI), Shiv Nadar University Chennai.
-- **Education:** M.Tech in Data Science, SRM Institute of Science and Technology (2026); B.E. in Electronics and Communication Engineering.
-- **Certification:** GitHub Copilot Certification.
+I’m now extending that industry experience into teaching and research:
 
-I enjoy turning real problems into maintainable tools, and explaining complex technical ideas in a clear, practical way.
+- **Academia:** Incoming **Assistant Professor — Computer Science Cluster**, School of Engineering, Dayananda Sagar University, Bengaluru (joining January 2027).
+- **Doctoral research:** Ph.D. in Computer Science & Engineering (Generative AI), Shiv Nadar University Chennai — pursuing.
+- **Postgraduate:** M.Tech in Data Science, SRM Institute of Science and Technology (2026), CGPA **8.46/10**.
+- **Undergraduate:** B.E. in Electronics & Communication Engineering, Jerusalem Engineering College, Anna University (2020), CGPA **7.23/10**.
+- **Certification:** Microsoft GitHub Copilot Certification.
 
-## Focus areas
+I enjoy building dependable data systems, creating useful AI-enabled applications, and making technical concepts easier to understand.
 
-| Data engineering | Applied AI & research | Software & teaching |
-|---|---|---|
-| SQL and query development | Generative AI | Python |
-| IBM DataStage and ETL | Multimodal AI | Web application development |
-| Teradata and data warehousing | NLP and machine learning | FastAPI and Streamlit |
-| Unix shell scripting | Wearable and behavioural signals | DBMS and data engineering education |
+## Professional highlights
+
+- Supported **60+ dependent parallel IBM DataStage production jobs** across critical batch cycles.
+- Worked on enterprise data workflows for Finance BI, Payments, Credit Card and Corporate business domains.
+- Performed SQL and ETL performance tuning across Oracle, Teradata and DataStage workloads.
+- Built Unix Shell automation for file validation, operational alerting, cleanup and data-migration support.
+- Contributed to data reconciliation, source-to-target validation, production troubleshooting and Root Cause Analysis.
+- Served as a technical point of contact for releases and supported onboarding/mentoring of new team members.
+
+### Recognition
+
+- **2× On-the-Spot Awards — TCS**, recognising technical ownership, delivery and production support.
+- **3× Best Team Awards — TCS**, as part of teams recognised for enterprise ETL delivery.
 
 ## Research direction
 
-My doctoral interests centre on **personalised, multimodal AI for assisted care**, particularly systems that can support people with communication limitations. I am exploring how wearable sensing, behavioural analytics, computer vision and speech-related cues can be combined into context-aware, privacy-conscious support systems.
+My doctoral interests centre on **personalised, multimodal AI for assisted care**, especially systems that may support people with communication limitations. I am interested in combining wearable sensing, behavioural analytics, computer vision and speech-related cues to develop context-aware, privacy-conscious support systems.
 
+Current areas of interest:
 - Multimodal learning and sensor fusion
 - Personalised distress and behavioural pattern detection
 - Wearable computing and human-centred AI
-- Privacy, explainability and responsible intervention design
+- Explainable AI, privacy and responsible intervention design
 
-This is an evolving research direction; specific study outcomes and publications will be added when they are ready to share.
+This is an evolving research direction; I will add publications and validated research outcomes as they become available.
 
 ## Selected projects
 
 ### [AI Emotional Wellness Buddy](https://github.com/tk1573-sys/AI-wellness-Buddy)
-A privacy-conscious emotional wellness and monitoring prototype focused on longitudinal tracking, emotion analysis, risk signals, explainability and context-aware safety routing.
+A privacy-conscious emotional wellness and monitoring prototype focused on longitudinal tracking, emotion analysis, risk signals, explainability, forecasting and context-aware safety routing.
 
-**Technologies:** Python, FastAPI, SQLite, Streamlit, NLP / transformer models.
+**Technologies:** Python, FastAPI, SQLite, Streamlit, NLP and transformer models.
 
 ### [Thamizh Life Command Centre](https://github.com/tk1573-sys/thamizh-app)
-A personal command-centre web app that brings career planning, learning, certifications, research and personal workflows into one organised workspace.
+A personal command-centre web application that organises career planning, learning, certifications, research and personal workflows in one workspace.
 
-**Technologies:** React, Vite, JavaScript, progressive web app patterns.
+**Technologies:** React, Vite, JavaScript and progressive web app patterns.
 
 ### [Personal Analytics Tracker](https://github.com/tk1573-sys/tracker)
-A Python-based analytics project for working with structured personal data and producing useful summaries and reports.
+A Python-based analytics project for working with structured personal data and producing summaries and reports.
 
-**Technologies:** Python, pandas, Excel reporting, data visualisation workflows.
+**Technologies:** Python, pandas, Excel reporting and data visualisation workflows.
 
 ### [Professional Portfolio](https://tk1573-sys.github.io/thamizamudhan-portfolio/)
 My portfolio bringing together professional experience, academic interests, selected projects and services.
 
----
-
 ## Technical toolkit
 
-**Languages & scripting**  
-SQL · Python · Unix Shell Scripting
+**Data engineering & ETL**  
+IBM DataStage · ETL Development · Job Sequencing · Parallel Jobs · Data Warehousing · Batch Processing · Data Quality · Data Reconciliation · Data Migration
 
-**Data platforms & engineering**  
-IBM DataStage · Teradata · ETL Development · Data Warehousing · Data Integration
+**Databases & query optimisation**  
+SQL · Oracle · Teradata · SQL Server · Stored Procedures · Query Optimisation · ETL Performance Tuning
 
-**AI & analytics**  
-Machine Learning · NLP · Transformer Models · Multimodal AI (research interest) · pandas
+**Programming & scripting**  
+Python · Unix Shell Scripting
 
-**Application development**  
-FastAPI · Streamlit · React · Vite · SQLite
+**Cloud & big data**  
+AWS · Amazon S3 · AWS Glue · Amazon Redshift · Apache Spark · Databricks · Snowflake
 
-**Workflow & tools**  
-Git · GitHub · GitHub Copilot · REST APIs
+**AI, analytics & application development**  
+Generative AI · NLP · Machine Learning · Explainable AI · FastAPI · Streamlit · Power BI · Tableau · Advanced Excel
+
+**Tools & delivery**  
+Git · GitHub · GitHub Copilot · ServiceNow · Agile · SDLC · Root Cause Analysis
+
+## Teaching interests
+
+SQL · Python · DBMS · Data Engineering · Data Warehousing · ETL · Artificial Intelligence · Machine Learning
 
 ## GitHub activity
 
-The chart below visualises contribution activity from GitHub. It is fetched dynamically; it is not a manually generated statistic.
+The contribution graph below is loaded dynamically from GitHub activity; no contribution counts, streaks or language percentages are manually invented.
 
 <p align="center"><img src="https://ghchart.rshah.org/701A3D/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%" /></p>
 <p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore my repositories →</a></p>
 
 ---
+
 <p align="center"><img src="assets/thamizh-footer.svg" alt="Build thoughtfully. Learn continuously. Create with purpose." width="100%" /></p>
 <p align="center"><sub>Always learning • Building useful systems • Sharing what I learn</sub></p>
