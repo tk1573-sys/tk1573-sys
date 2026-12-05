@@ -15,9 +15,9 @@
       <h3>Data Engineer · Incoming Assistant Professor · Generative AI Researcher</h3>
       <p><b>Building reliable data systems. Exploring human-centred AI. Making computer science practical to learn.</b></p>
       <p>
-        <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=BAE6FD" alt="Portfolio"></a>
-        <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/LINKEDIN-123B68?style=for-the-badge&logo=linkedin&logoColor=BAE6FD" alt="LinkedIn"></a>
-        <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+        <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-190B12?style=for-the-badge&logo=googlechrome&logoColor=BAE6FD" alt="Portfolio"></a>
+        <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/LINKEDIN-451126?style=for-the-badge&logo=linkedin&logoColor=BAE6FD" alt="LinkedIn"></a>
+        <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-701A3D?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
       </p>
     </td>
     <td width="26%" align="center" valign="middle">
@@ -98,15 +98,15 @@ My PhD direction explores intelligent systems that combine contextual and behavi
 | **Analytics & engineering tools** | Power BI, Tableau, Advanced Excel, Git, GitHub, GitHub Copilot, ServiceNow, Agile, SDLC |
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-0B1F3A?style=flat-square&logo=postgresql&logoColor=BAE6FD" alt="SQL">
-  <img src="https://img.shields.io/badge/Python-123B68?style=flat-square&logo=python&logoColor=BAE6FD" alt="Python">
-  <img src="https://img.shields.io/badge/IBM_DataStage-1D4ED8?style=flat-square" alt="IBM DataStage">
-  <img src="https://img.shields.io/badge/Teradata-1E40AF?style=flat-square" alt="Teradata">
-  <img src="https://img.shields.io/badge/AWS-075985?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Apache_Spark-0C4A6E?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
-  <img src="https://img.shields.io/badge/Generative_AI-2563EB?style=flat-square" alt="Generative AI">
-  <img src="https://img.shields.io/badge/FastAPI-164E63?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/GitHub_Copilot-1E3A8A?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+  <img src="https://img.shields.io/badge/SQL-190B12?style=flat-square&logo=postgresql&logoColor=BAE6FD" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-451126?style=flat-square&logo=python&logoColor=BAE6FD" alt="Python">
+  <img src="https://img.shields.io/badge/IBM_DataStage-701A3D?style=flat-square" alt="IBM DataStage">
+  <img src="https://img.shields.io/badge/Teradata-701A3D?style=flat-square" alt="Teradata">
+  <img src="https://img.shields.io/badge/AWS-451126?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Apache_Spark-451126?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
+  <img src="https://img.shields.io/badge/Generative_AI-701A3D?style=flat-square" alt="Generative AI">
+  <img src="https://img.shields.io/badge/FastAPI-451126?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/GitHub_Copilot-451126?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
 </p>
 
 ## 05 / FEATURED PROJECTS
@@ -202,9 +202,9 @@ See the [achievement and milestone log](ACHIEVEMENTS.md) for the structured reco
 ## 09 / CONNECT
 
 <p align="center">
-  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=BAE6FD" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-123B68?style=for-the-badge&logo=linkedin&logoColor=BAE6FD" alt="LinkedIn"></a>
-  <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"></a>
+  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-190B12?style=for-the-badge&logo=googlechrome&logoColor=BAE6FD" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-451126?style=for-the-badge&logo=linkedin&logoColor=BAE6FD" alt="LinkedIn"></a>
+  <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-701A3D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects"></a>
 </p>
 
 <p align="center">
