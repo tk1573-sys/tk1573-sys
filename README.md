@@ -1,133 +1,150 @@
-<!-- Profile README for @tk1573-sys. Public-safe version: phone number and private contact details intentionally omitted. -->
-<p align="center"><img src="assets/thamizh-hero.svg" alt="Thamizamudhan K — Data Engineering, Academia and Applied AI" width="100%" /></p>
+<!-- Profile README for @tk1573-sys. Public-safe: no personal phone number or private email. -->
+
 <p align="center">
-  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
-  <a href="https://github.com/tk1573-sys?tab=repositories"><strong>Repositories</strong></a>
+  <img src="https://raw.githubusercontent.com/tk1573-sys/tk1573-sys/main/assets/thamizh-photo.webp" alt="Thamizamudhan K — professional portrait" width="190" />
+</p>
+
+<p align="center">
+  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B3B70?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/LINKEDIN-155E9A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+</p>
+
+<p align="center"><img src="assets/thamizh-hero.svg" alt="Engineering, Research and Education" width="100%" /></p>
+
+<p align="center">
+  <strong>Data Engineer</strong> &nbsp;•&nbsp; <strong>Incoming Assistant Professor</strong> &nbsp;•&nbsp; <strong>Generative AI PhD Researcher</strong>
 </p>
 
 ---
 
-## About
+## 👋 About me
 
-I’m **Thamizamudhan K**, a Data Engineer and ETL Developer with **4.5+ years of enterprise experience at Tata Consultancy Services (May 2022–Present)**, supporting the Qantas Airways account across Finance BI, Payments, Credit Card and Corporate domains. My work spans IBM DataStage, SQL, data warehousing, production operations, data quality and performance tuning.
+I’m **Thamizamudhan K**, a Data Engineer and ETL Developer with **4.5+ years of enterprise experience at Tata Consultancy Services (May 2022–present)**. I have supported the Qantas Airways engagement across Finance BI, Payments, Credit Card and Corporate data domains, working with IBM DataStage, SQL, data warehousing, production operations, data quality and performance tuning.
 
-I’m now extending that industry experience into teaching and research:
+I’m now bringing together **industry engineering, higher education and applied AI research**.
 
-- **Academia:** Incoming **Assistant Professor — Computer Science Cluster**, School of Engineering, Dayananda Sagar University, Bengaluru (joining January 2027).
-- **Doctoral research:** Ph.D. in Computer Science & Engineering (Generative AI), Shiv Nadar University Chennai — pursuing.
-- **Postgraduate:** M.Tech in Data Science, SRM Institute of Science and Technology (2026), CGPA **8.46/10**.
-- **Undergraduate:** B.E. in Electronics & Communication Engineering, Jerusalem Engineering College, Anna University (2020), CGPA **7.23/10**.
-- **Completed certification:** GitHub Copilot Certification.
-- **Further certifications:** Additional cloud, data engineering and AI credentials are in progress; I will add each to the completed list only after earning it.
+| Area | Current profile |
+|---|---|
+| **Industry** | Data Engineer / ETL Developer — Tata Consultancy Services |
+| **Academia** | Incoming Assistant Professor — Computer Science Cluster, School of Engineering, Dayananda Sagar University, Bengaluru; joining planned for **January 2027** (exact date to be confirmed) |
+| **Doctoral study** | Part-time PhD, Computer Science & Engineering (Generative AI), Shiv Nadar University Chennai — pursuing |
+| **Postgraduate** | M.Tech, Data Science — SRM Institute of Science and Technology (2026), CGPA **8.46/10** |
+| **Undergraduate** | B.E., Electronics & Communication Engineering — Jerusalem Engineering College, Anna University (2020), CGPA **7.23/10** |
+| **Completed certification** | Microsoft GitHub Copilot Certification |
 
-I enjoy building dependable data systems, creating useful AI-enabled applications, and making technical concepts easier to understand.
+## 🧭 Professional journey
 
-## Professional highlights
+<details open>
+<summary><strong>Enterprise data engineering — TCS</strong></summary>
 
 - Supported **60+ dependent parallel IBM DataStage production jobs** across critical batch cycles.
-- Worked on enterprise data workflows for Finance BI, Payments, Credit Card and Corporate business domains.
+- Worked across Finance BI, Payments, Credit Card and Corporate business workflows.
 - Performed SQL and ETL performance tuning across Oracle, Teradata and DataStage workloads.
 - Built Unix Shell automation for file validation, operational alerting, cleanup and data-migration support.
 - Contributed to data reconciliation, source-to-target validation, production troubleshooting and Root Cause Analysis.
-- Served as a technical point of contact for releases and supported onboarding/mentoring of new team members.
+- Supported releases, onboarding and knowledge sharing with team members.
 
-### Recognition
+**Recognition:** 2× On-the-Spot Awards and 3× Best Team Awards at TCS.
+</details>
 
-- **2× On-the-Spot Awards — TCS**, recognising technical ownership, delivery and production support.
-- **3× Best Team Awards — TCS**, as part of teams recognised for enterprise ETL delivery.
+<details>
+<summary><strong>Academia and teaching — DSU</strong></summary>
 
-## Certifications & continuous learning
+Preparing to join Dayananda Sagar University, Bengaluru, as an Assistant Professor in the Computer Science Cluster in January 2027. The exact joining date is not yet confirmed.
 
-### Completed
-- GitHub Copilot Certification
+**Teaching interests:** SQL, Python, DBMS, Data Engineering, Data Warehousing, ETL, Artificial Intelligence and Machine Learning.
+</details>
 
-### In progress
-I am continuing professional development across cloud platforms, data engineering, modern data platforms and AI. Exams, registrations and preparation activities are not presented as completed certifications.
+<details>
+<summary><strong>Doctoral research — Shiv Nadar University Chennai</strong></summary>
 
-New credentials will be added here only after successful completion and verification. See the [Achievement & Certification Log](ACHIEVEMENTS.md) for the update record.
+Pursuing part-time doctoral research in Computer Science & Engineering, with a focus on Generative AI and human-centred intelligent systems.
+</details>
 
-## Research direction
+## 🔬 Research interests
 
-My doctoral interests centre on **personalised, multimodal AI for assisted care**, especially systems that may support people with communication limitations. I am interested in combining wearable sensing, behavioural analytics, computer vision and speech-related cues to develop context-aware, privacy-conscious support systems.
+My evolving doctoral direction centres on **personalised, multimodal AI for assisted care**, especially systems that may support people with communication limitations. I am interested in combining wearable sensing, behavioural analytics, computer vision and speech-related cues to develop context-aware, privacy-conscious support systems.
 
-Current areas of interest:
+<p>
+  <img src="https://img.shields.io/badge/Multimodal_AI-0B3B70?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wearable_Computing-155E9A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Human--Centred_AI-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Explainable_AI-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Privacy--Preserving_Systems-1E40AF?style=flat-square" />
+</p>
+
 - Multimodal learning and sensor fusion
 - Personalised distress and behavioural pattern detection
 - Wearable computing and human-centred AI
 - Explainable AI, privacy and responsible intervention design
 
-This is an evolving research direction; I will add publications and validated research outcomes as they become available.
+*Research outcomes and publications will be added when validated and available.*
 
-## Selected projects
+## 🛠️ Technical toolkit
 
-### Intelligent Classroom Attendance Using Face Detection (Smart Grid Technology) Through IoT
-A collaborative undergraduate project exploring automated classroom attendance using computer vision and IoT connectivity. The approach combined Viola–Jones face detection with SVM-based face recognition, with image processing implemented in MATLAB and hardware connectivity using Arduino Uno and an Arduino Ethernet Shield.
+| Domain | Technologies and capabilities |
+|---|---|
+| **Data engineering & ETL** | IBM DataStage, ETL development, parallel jobs, job sequencing, data warehousing, batch processing, data quality, reconciliation and migration |
+| **Databases** | SQL, Oracle, Teradata, SQL Server, stored procedures, query optimisation and performance tuning |
+| **Programming** | Python, Unix Shell Scripting |
+| **Cloud & data platforms** | AWS, Amazon S3, AWS Glue, Amazon Redshift, Apache Spark, Databricks, Snowflake |
+| **AI & application development** | Generative AI, NLP, machine learning, explainable AI, FastAPI, Streamlit |
+| **Analytics & delivery** | Power BI, Tableau, Advanced Excel, Git, GitHub, GitHub Copilot, ServiceNow, Agile and SDLC |
 
-**Technologies:** MATLAB, image processing, Viola–Jones, SVM, Arduino Uno, Arduino Ethernet Shield, IoT.
+## 🚀 Selected projects
 
-<sub>Undergraduate team project. No separate public source repository or live demo link is currently available.</sub>
+A selection of engineering, productivity and applied AI work. Project descriptions reflect the current repository documentation; prototypes are not presented as production-validated systems.
 
-### [AI Emotional Wellness Buddy](https://github.com/tk1573-sys/AI-wellness-Buddy)
-A privacy-conscious emotional wellness and monitoring prototype focused on longitudinal tracking, emotion analysis, risk signals, explainability, forecasting and context-aware safety routing.
+| Project | What it does | Stack |
+|---|---|---|
+| **[AI Emotional Wellness Buddy](https://github.com/tk1573-sys/AI-wellness-Buddy)** | Privacy-conscious emotional wellness prototype for longitudinal tracking, emotion analysis, risk signals, explainability, forecasting and context-aware safety routing. | Python · FastAPI · SQLite · Streamlit · NLP |
+| **[Thamizh Life Command Centre](https://github.com/tk1573-sys/thamizh-app)** | Personal command-centre web app bringing career planning, learning, certifications, research and personal workflows into one workspace. | React · Vite · JavaScript · PWA |
+| **[Thamizh Life Coach](https://github.com/tk1573-sys/thamizh-life-coach)** | Windows desktop productivity companion with reminders, system-tray workflow, voice interactions and optional AI coaching. | Python · Gemini API · TTS · Windows |
+| **[PolicyX — Evidence-Grounded Policy Intelligence](https://github.com/tk1573-sys/policyx-global)** | Proof of concept for policy-document ingestion, evidence-grounded Q&A, document lineage, structured extraction and human-reviewed policy-note drafting. | Python · FastAPI · SQLite · OCR |
+| **[Personal Analytics Tracker](https://github.com/tk1573-sys/tracker)** | Modular analytics platform for transforming structured tracking data into Excel dashboards and Power BI reporting assets. | Python · pandas · XlsxWriter · Power BI |
+| **[Professional Portfolio](https://tk1573-sys.github.io/thamizamudhan-portfolio/)** | Portfolio covering professional experience, academic interests, projects, mini projects and services. | Web · GitHub Pages |
 
-**Technologies:** Python, FastAPI, SQLite, Streamlit, NLP and transformer models.
+### 🎓 Undergraduate project
 
-### [Thamizh Life Command Centre](https://github.com/tk1573-sys/thamizh-app)
-A personal command-centre web application that organises career planning, learning, certifications, research and personal workflows in one workspace.
+**Intelligent Classroom Attendance Using Face Detection (Smart Grid Technology) Through IoT**
 
-**Technologies:** React, Vite, JavaScript and progressive web app patterns.
+A collaborative undergraduate project exploring automated classroom attendance using computer vision and IoT connectivity. The approach combined **Viola–Jones face detection** with **SVM-based face recognition**. Image processing was implemented in MATLAB, with hardware connectivity through Arduino Uno and an Arduino Ethernet Shield.
 
-### [Thamizh Life Coach](https://github.com/tk1573-sys/thamizh-life-coach)
-A standalone Windows desktop productivity companion with scheduled reminders, a system-tray interface, voice interactions, an illustrated avatar and optional Gemini-powered coaching. It stores local profile and chat data with encryption; automatic sync requires a separately configured bridge.
+**Technologies:** MATLAB · Image Processing · Viola–Jones · SVM · Arduino Uno · Arduino Ethernet Shield · IoT
 
-**Technologies:** Python, Windows desktop development, Gemini API, text-to-speech, encrypted local storage.
+<sub>Collaborative team project. A separate public source repository or live demo is not currently available.</sub>
 
-### [PolicyX — Evidence-Grounded Policy Intelligence](https://github.com/tk1573-sys/policyx-global)
-A locally deployable proof of concept for government-finance policy workflows. It supports policy-document ingestion, OCR fallback, evidence-grounded Q&A, current/superseded document lineage, structured extraction, deterministic policy comparisons and human-reviewed policy-note drafting.
+## 🧑‍🏫 Teaching interests
 
-**Technologies:** Python, FastAPI, SQLite, OCR, TF-IDF retrieval and optional LLM integration.
-
-### [Personal Analytics Tracker](https://github.com/tk1573-sys/tracker)
-A modular Python analytics platform that transforms structured tracking data into Excel dashboards and Power BI reporting assets, with configurable data processing and an AI-ready insights layer.
-
-**Technologies:** Python, pandas, XlsxWriter, PyYAML, Excel, Power BI and pytest.
-
-### [Professional Portfolio](https://tk1573-sys.github.io/thamizamudhan-portfolio/)
-My portfolio bringing together professional experience, academic interests, selected projects and services.
-
-## Technical toolkit
-
-**Data engineering & ETL**  
-IBM DataStage · ETL Development · Job Sequencing · Parallel Jobs · Data Warehousing · Batch Processing · Data Quality · Data Reconciliation · Data Migration
-
-**Databases & query optimisation**  
-SQL · Oracle · Teradata · SQL Server · Stored Procedures · Query Optimisation · ETL Performance Tuning
-
-**Programming & scripting**  
-Python · Unix Shell Scripting
-
-**Cloud & big data**  
-AWS · Amazon S3 · AWS Glue · Amazon Redshift · Apache Spark · Databricks · Snowflake
-
-**AI, analytics & application development**  
-Generative AI · NLP · Machine Learning · Explainable AI · FastAPI · Streamlit · Power BI · Tableau · Advanced Excel
-
-**Tools & delivery**  
-Git · GitHub · GitHub Copilot · ServiceNow · Agile · SDLC · Root Cause Analysis
-
-## Teaching interests
+<p>
+  <img src="https://img.shields.io/badge/SQL-0B3B70?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-155E9A?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/DBMS-1D4ED8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data_Engineering-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_&_ML-1E40AF?style=for-the-badge" />
+</p>
 
 SQL · Python · DBMS · Data Engineering · Data Warehousing · ETL · Artificial Intelligence · Machine Learning
 
-## GitHub activity
+## 🏅 Certifications & continuous learning
 
-The contribution graph below is loaded dynamically from GitHub activity; no contribution counts, streaks or language percentages are manually invented.
+- **Completed:** Microsoft GitHub Copilot Certification.
+- **In progress:** Continued learning across cloud platforms, data engineering, modern data platforms and AI.
+- Exams, registrations and preparation activities are not listed as completed certifications.
 
-<p align="center"><img src="https://ghchart.rshah.org/2563EB/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%" /></p>
-<p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore my repositories →</a> &nbsp;•&nbsp; <a href="ACHIEVEMENTS.md">Achievement & Certification Log</a></p>
+See the [Achievement & Certification Log](ACHIEVEMENTS.md) for updates.
+
+## 📈 GitHub activity
+
+<p align="center"><img src="https://ghchart.rshah.org/2563EB/tk1573-sys" alt="GitHub contribution activity for tk1573-sys" width="100%" /></p>
+<p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore all repositories →</a></p>
 
 ---
 
-<p align="center"><img src="assets/thamizh-footer.svg" alt="Build thoughtfully. Learn continuously. Create with purpose." width="100%" /></p>
+<p align="center">
+  <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-0B3B70?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-155E9A?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
 <p align="center"><sub>Always learning • Building useful systems • Sharing what I learn</sub></p>
