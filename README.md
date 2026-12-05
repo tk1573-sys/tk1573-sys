@@ -151,3 +151,13 @@ For the milestone log, see **[ACHIEVEMENTS.md](ACHIEVEMENTS.md)**.
 </p>
 
 <p align="center"><sub>Engineer with purpose · Teach with clarity · Research with curiosity</sub></p>
+
+
+## 08 / GITHUB CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0EA5E9/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%">
+</p>
+
+<sub>Contribution activity is rendered from GitHub contribution data; no activity totals or streaks are invented.</sub>
+
