@@ -1,31 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
-<title id="t">Thamizamudhan K | Engineering, Academia and AI Research</title>
-<desc id="d">A premium midnight-black and deep-navy banner with electric-blue and cyan accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Thamizamudhan K — Data Engineering, Academia and Generative AI Research</title>
+<desc id="desc">Midnight black and deep navy banner with electric blue and cyan technical details and subtle motion.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03050A"/><stop offset=".52" stop-color="#07152B"/><stop offset="1" stop-color="#0B2A50"/></linearGradient>
-  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity=".07" stroke-width="1"/></pattern>
+ <linearGradient id="bg-main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03060D"/><stop offset=".55" stop-color="#07172B"/><stop offset="1" stop-color="#0B2F57"/></linearGradient>
+ <linearGradient id="beam-main" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset=".55" stop-color="#38BDF8"/><stop offset="1" stop-color="#A5F3FC"/></linearGradient>
+ <radialGradient id="glow-main"><stop offset="0" stop-color="#0EA5E9" stop-opacity=".28"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid-main" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity=".09"/></pattern>
 </defs>
-<rect width="1200" height="330" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="330" rx="22" fill="url(#grid)"/>
-<path d="M760 0L1200 0 1200 330 940 330Z" fill="#0B3B70" opacity=".18"/>
-<path d="M820 0L1200 0 1200 8 820 8Z" fill="url(#blue)" opacity=".9"/>
-<g fill="none" stroke="#38BDF8" stroke-opacity=".35" stroke-width="2">
- <path d="M830 70h110l44 44h90M865 250h100l42-42h135M1020 52l44 44v44"/>
- <circle cx="830" cy="70" r="5" fill="#38BDF8"/><circle cx="1074" cy="114" r="5" fill="#38BDF8"/>
- <circle cx="865" cy="250" r="5" fill="#38BDF8"/><circle cx="1152" cy="208" r="5" fill="#38BDF8"/>
-</g>
+<rect width="1200" height="360" rx="24" fill="url(#bg-main)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid-main)"/>
+<ellipse cx="1020" cy="170" rx="250" ry="220" fill="url(#glow-main)"/>
+<path d="M760 360C880 250 930 80 1200 40" fill="none" stroke="#38BDF8" stroke-opacity=".22" stroke-width="2"/>
+<path d="M760 360C880 250 930 80 1200 40" fill="none" stroke="url(#beam-main)" stroke-width="2.5" stroke-dasharray="10 18"><animate attributeName="stroke-dashoffset" values="0;-112" dur="9s" repeatCount="indefinite"/></path>
+<g fill="none" stroke="#38BDF8" stroke-opacity=".42" stroke-width="1.6"><path d="M860 72h110l38 38h112M900 270h100l48-48h110M1040 48v50l36 36"/><circle cx="860" cy="72" r="4" fill="#38BDF8"/><circle cx="1120" cy="110" r="4" fill="#38BDF8"/><circle cx="900" cy="270" r="4" fill="#38BDF8"/><circle cx="1158" cy="222" r="4" fill="#38BDF8"/></g>
 <g font-family="Segoe UI,Arial,sans-serif">
- <text x="72" y="72" fill="#7DD3FC" font-size="15" font-weight="700" letter-spacing="5">DATA • SYSTEMS • INTELLIGENCE</text>
- <text x="68" y="151" fill="#F8FAFC" font-size="54" font-weight="700" letter-spacing="1">THAMIZHAMUDHAN K</text>
- <rect x="72" y="174" width="570" height="4" rx="2" fill="url(#blue)"/>
- <text x="72" y="220" fill="#DBEAFE" font-size="22" font-weight="600">DATA ENGINEERING  /  COMPUTER SCIENCE</text>
- <text x="72" y="255" fill="#BAE6FD" font-size="20">ACADEMIA  /  GENERATIVE AI RESEARCH</text>
- <text x="72" y="300" fill="#60A5FA" font-size="14" letter-spacing="2">BUILDING RELIABLE DATA SYSTEMS AND HUMAN-CENTRED AI</text>
-</g>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#BFDBFE" text-anchor="end">
- <text x="1130" y="275" font-size="13" letter-spacing="3">ENGINEER</text>
- <text x="1130" y="296" font-size="13" letter-spacing="3">EDUCATOR</text>
- <text x="1130" y="317" font-size="13" letter-spacing="3">RESEARCHER</text>
-</g>
+<text x="72" y="76" fill="#7DD3FC" font-size="15" font-weight="700" letter-spacing="5">ENGINEERING  •  RESEARCH  •  EDUCATION</text>
+<text x="68" y="158" fill="#F8FAFC" font-size="54" font-weight="700">THAMIZHAMUDHAN K</text>
+<rect x="72" y="181" width="565" height="4" rx="2" fill="url(#beam-main)"/>
+<rect x="72" y="181" width="565" height="4" rx="2" fill="#E0F2FE" opacity=".4"><animate attributeName="opacity" values=".12;.65;.12" dur="4s" repeatCount="indefinite"/></rect>
+<text x="72" y="228" fill="#DBEAFE" font-size="22" font-weight="600">DATA ENGINEER  /  INCOMING ASSISTANT PROFESSOR</text>
+<text x="72" y="265" fill="#BAE6FD" font-size="20">GENERATIVE AI RESEARCH  /  COMPUTER SCIENCE</text>
+<text x="72" y="316" fill="#60A5FA" font-size="14" letter-spacing="2.2">SQL  •  PYTHON  •  ETL  •  MULTIMODAL AI  •  HUMAN-CENTRED SYSTEMS</text></g>
+<circle cx="1080" cy="180" r="92" fill="none" stroke="#38BDF8" stroke-opacity=".22" stroke-width="1.5"/>
+<circle cx="1080" cy="180" r="112" fill="none" stroke="#60A5FA" stroke-opacity=".22" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 1080 180" to="360 1080 180" dur="48s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="68" r="4" fill="#7DD3FC"/>
 </svg>
