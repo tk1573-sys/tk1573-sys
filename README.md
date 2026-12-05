@@ -125,7 +125,7 @@ SQL · Python · DBMS · Data Engineering · Data Warehousing · ETL · Artifici
 
 The contribution graph below is loaded dynamically from GitHub activity; no contribution counts, streaks or language percentages are manually invented.
 
-<p align="center"><img src="https://ghchart.rshah.org/701A3D/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%" /></p>
+<p align="center"><img src="https://ghchart.rshah.org/2563EB/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%" /></p>
 <p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore my repositories →</a> &nbsp;•&nbsp; <a href="ACHIEVEMENTS.md">Achievement & Certification Log</a></p>
 
 ---
