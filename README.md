@@ -1,4 +1,5 @@
 <!-- Profile README for @tk1573-sys. Public-safe version: phone number and private contact details intentionally omitted. -->
+<p align="center"><img src="assets/thamizh-avatar.svg" alt="Illustrated avatar of Thamizamudhan K" width="170" /></p>
 <p align="center"><img src="assets/thamizh-hero.svg" alt="Thamizamudhan K — Data Engineering, Academia and Applied AI" width="100%" /></p>
 <p align="center">
   <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
@@ -49,6 +50,13 @@ Current areas of interest:
 This is an evolving research direction; I will add publications and validated research outcomes as they become available.
 
 ## Selected projects
+
+### Intelligent Classroom Attendance Using Face Detection (Smart Grid Technology) Through IoT
+A collaborative undergraduate project exploring automated classroom attendance using computer vision and IoT connectivity. The approach combined Viola–Jones face detection with SVM-based face recognition, with image processing implemented in MATLAB and hardware connectivity using Arduino Uno and an Arduino Ethernet Shield.
+
+**Technologies:** MATLAB, image processing, Viola–Jones, SVM, Arduino Uno, Arduino Ethernet Shield, IoT.
+
+<sub>Undergraduate team project. No separate public source repository or live demo link is currently available.</sub>
 
 ### [AI Emotional Wellness Buddy](https://github.com/tk1573-sys/AI-wellness-Buddy)
 A privacy-conscious emotional wellness and monitoring prototype focused on longitudinal tracking, emotion analysis, risk signals, explainability, forecasting and context-aware safety routing.
