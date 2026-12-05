@@ -11,7 +11,7 @@
 
 ## About
 
-I’m **Thamizamudhan K**, a Data Engineer and ETL Developer with **4.5+ years of enterprise experience at Tata Consultancy Services**, supporting the Qantas Airways account across Finance BI, Payments, Credit Card and Corporate domains. My work spans IBM DataStage, SQL, data warehousing, production operations, data quality and performance tuning.
+I’m **Thamizamudhan K**, a Data Engineer and ETL Developer with **4.5+ years of enterprise experience at Tata Consultancy Services (May 2022–Present)**, supporting the Qantas Airways account across Finance BI, Payments, Credit Card and Corporate domains. My work spans IBM DataStage, SQL, data warehousing, production operations, data quality and performance tuning.
 
 I’m now extending that industry experience into teaching and research:
 
