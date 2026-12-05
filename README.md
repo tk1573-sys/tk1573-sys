@@ -19,7 +19,8 @@ I’m now extending that industry experience into teaching and research:
 - **Doctoral research:** Ph.D. in Computer Science & Engineering (Generative AI), Shiv Nadar University Chennai — pursuing.
 - **Postgraduate:** M.Tech in Data Science, SRM Institute of Science and Technology (2026), CGPA **8.46/10**.
 - **Undergraduate:** B.E. in Electronics & Communication Engineering, Jerusalem Engineering College, Anna University (2020), CGPA **7.23/10**.
-- **Certification:** Microsoft GitHub Copilot Certification.
+- **Completed certification:** GitHub Copilot Certification.
+- **Further certifications:** Additional cloud, data engineering and AI credentials are in progress; I will add each to the completed list only after earning it.
 
 I enjoy building dependable data systems, creating useful AI-enabled applications, and making technical concepts easier to understand.
 
@@ -36,6 +37,16 @@ I enjoy building dependable data systems, creating useful AI-enabled application
 
 - **2× On-the-Spot Awards — TCS**, recognising technical ownership, delivery and production support.
 - **3× Best Team Awards — TCS**, as part of teams recognised for enterprise ETL delivery.
+
+## Certifications & continuous learning
+
+### Completed
+- GitHub Copilot Certification
+
+### In progress
+I am continuing professional development across cloud platforms, data engineering, modern data platforms and AI. Exams, registrations and preparation activities are not presented as completed certifications.
+
+New credentials will be added here only after successful completion and verification. See the [Achievement & Certification Log](ACHIEVEMENTS.md) for the update record.
 
 ## Research direction
 
@@ -115,7 +126,7 @@ SQL · Python · DBMS · Data Engineering · Data Warehousing · ETL · Artifici
 The contribution graph below is loaded dynamically from GitHub activity; no contribution counts, streaks or language percentages are manually invented.
 
 <p align="center"><img src="https://ghchart.rshah.org/701A3D/tk1573-sys" alt="GitHub contribution graph for tk1573-sys" width="100%" /></p>
-<p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore my repositories →</a></p>
+<p align="center"><a href="https://github.com/tk1573-sys?tab=repositories">Explore my repositories →</a> &nbsp;•&nbsp; <a href="ACHIEVEMENTS.md">Achievement & Certification Log</a></p>
 
 ---
 
