@@ -30,9 +30,9 @@
  <text x="76" y="385" fill="#E2E8F0" font-size="17">Building reliable data systems and human-centred AI</text>
  <text x="76" y="458" fill="#60A5FA" font-size="14" letter-spacing="3">SQL  ·  PYTHON  ·  ETL  ·  MULTIMODAL AI</text>
 </g>
-<circle cx="950" cy="245" r="181" fill="#07182D" stroke="url(#ring)" stroke-width="7"/>
+<circle cx="950" cy="245" r="181" fill="#07182D" stroke="url(#ring)" stroke-width="7" stroke-dasharray="860 280"><animate attributeName="stroke-dashoffset" values="0;-1140" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="6;9;6" dur="5s" repeatCount="indefinite"/></circle>
 <circle cx="950" cy="245" r="170" fill="none" stroke="#BFDBFE" stroke-opacity=".65" stroke-width="1.5"/>
 <image href="https://raw.githubusercontent.com/tk1573-sys/tk1573-sys/main/assets/thamizh-photo.webp" x="784" y="79" width="332" height="332" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)"/>
-<circle cx="950" cy="245" r="181" fill="none" stroke="url(#ring)" stroke-width="7"/>
-<g fill="#93C5FD"><circle cx="786" cy="170" r="4"/><circle cx="1118" cy="330" r="4"/><circle cx="1085" cy="91" r="3"/></g>
+<circle cx="950" cy="245" r="188" fill="none" stroke="#60A5FA" stroke-width="2" stroke-dasharray="5 15" opacity=".8"><animate attributeName="stroke-dashoffset" values="0;80" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;.9;.35" dur="6s" repeatCount="indefinite"/></circle>
+<g fill="#93C5FD"><circle cx="786" cy="170" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="1118" cy="330" r="4"><animate attributeName="opacity" values="1;.25;1" dur="4.5s" repeatCount="indefinite"/></circle><circle cx="1085" cy="91" r="3"><animate attributeName="r" values="2;5;2" dur="4s" repeatCount="indefinite"/></circle></g>
 </svg>
