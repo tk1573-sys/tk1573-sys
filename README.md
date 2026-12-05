@@ -1,6 +1,6 @@
 <!--
   GitHub Profile README — @tk1573-sys
-  Theme: Elite Blue / Midnight Navy / Electric Blue / Cyan / Silver
+  Theme: Burgundy / Midnight Navy / Electric Blue / Cyan / Silver
   Public-safe profile: personal phone number and private credentials intentionally omitted.
 -->
 
