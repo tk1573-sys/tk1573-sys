@@ -1,5 +1,4 @@
 <!-- Profile README for @tk1573-sys. Public-safe version: phone number and private contact details intentionally omitted. -->
-<p align="center"><img src="https://raw.githubusercontent.com/tk1573-sys/tk1573-sys/main/assets/thamizh-photo-avatar.gif?v=192ed7f" alt="Animated portrait alternating between my real photo and illustrated avatar" width="190" /></p>
 <p align="center"><img src="assets/thamizh-hero.svg" alt="Thamizamudhan K — Data Engineering, Academia and Applied AI" width="100%" /></p>
 <p align="center">
   <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><strong>Portfolio</strong></a> &nbsp;•&nbsp;
