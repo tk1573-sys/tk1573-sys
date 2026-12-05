@@ -1,14 +1,12 @@
 # Achievement & Certification Log
 
-This file is the running record of verified professional, academic, project and certification milestones for **Thamizamudhan K**.
+A concise, evidence-led record of verified professional, academic, project and certification milestones for **Thamizamudhan K**.
 
-The profile README links here so new achievements can be added over time without presenting planned or attempted certifications as completed.
+## Completed certification
 
-## Completed certifications
-
-| Credential | Status | Evidence |
-|---|---|---|
-| GitHub Copilot Certification | Completed | Add public credential URL or certificate image when available |
+| Credential | Status |
+|---|---|
+| Microsoft GitHub Copilot Certification | Completed |
 
 ## Professional recognition
 
@@ -19,38 +17,44 @@ The profile README links here so new achievements can be added over time without
 
 ## Professional milestones
 
-- Data Engineer / ETL Developer at Tata Consultancy Services, supporting the Qantas Airways account.
-- Supported 60+ dependent parallel IBM DataStage production jobs.
-- Incoming Assistant Professor — CS Cluster, School of Engineering, Dayananda Sagar University, Bengaluru; joining January 2027.
+- Data Engineer / ETL Developer at Tata Consultancy Services from May 2022, supporting the Qantas Airways account across Finance BI, Payments, Credit Card and Corporate domains.
+- Supported **60+ dependent parallel IBM DataStage production jobs** across critical production batch cycles.
+- Worked on ETL development, SQL and ETL performance tuning, Unix Shell automation, data reconciliation, source-to-target validation, production troubleshooting and ServiceNow workflows.
+- Incoming Assistant Professor — Computer Science Cluster, School of Engineering, Dayananda Sagar University, Bengaluru; confirmed joining date **4 January 2027**.
 
 ## Academic milestones
 
-- B.E. in Electronics and Communication Engineering — completed.
-- M.Tech in Data Science — completed in 2026.
-- PhD in Computer Science and Engineering (Generative AI), Shiv Nadar University Chennai — pursuing.
+- **B.E., Electronics & Communication Engineering** — Jerusalem Engineering College, Anna University, 2020; CGPA **7.23/10**.
+- **M.Tech, Data Science** — SRM Institute of Science and Technology, completed 2026; CGPA **8.46/10**.
+- **Part-time PhD, Computer Science & Engineering (Generative AI)** — Shiv Nadar University Chennai; pursuing.
 
 ## Project milestones
 
-- Built and published the AI Emotional Wellness Buddy project.
-- Built the Thamizh Life Command Centre.
-- Developed the Thamizh Life Coach Windows desktop companion.
-- Developed PolicyX, an evidence-grounded policy intelligence proof of concept.
-- Built the Personal Analytics Tracker.
-- Undergraduate project: Intelligent Classroom Attendance Using Face Detection (Smart Grid Technology) Through IoT.
+- **AI Emotional Wellness Buddy:** privacy-conscious prototype for emotion analysis, longitudinal tracking, risk signals, explainability, forecasting and context-aware safety routing.
+- **Thamizh Life Command Centre:** personal command-centre application for career, learning, research and personal workflows.
+- **Thamizh Life Coach:** Windows desktop productivity companion with reminders, voice interactions and optional AI coaching.
+- **PolicyX:** evidence-grounded policy-document intelligence proof of concept.
+- **Personal Analytics Tracker:** Python-based analytics and dashboard project.
+- **Undergraduate capstone (2020):** *Intelligent Classroom Attendance Using Face Detection (Smart Grid Technology) Through IoT*, a team project using MATLAB image processing, face detection/recognition methods and Arduino-based IoT connectivity.
+- **Cloud Data Lake & Redshift ETL Pipeline:** academic/technical project work using AWS S3, Python, Spark and Redshift.
+- **Distributed Transaction Batch Processing:** project work using Apache Spark and Python.
 
-## Certifications in progress
+## Research direction
 
-Add certification names here only when the user wants to publicly disclose their preparation or registration status. Use one of these labels:
+Part-time doctoral research in Generative AI, with interests in personalised and multimodal AI, wearable sensing, behavioural analytics, computer vision, speech-related cues, explainable AI and privacy-conscious systems for assisted care.
+
+## Certification status policy
+
+Only credentials confirmed as earned are listed under **Completed certification**. Courses, registrations, exam attempts and preparation activities are not presented as completed certifications.
+
+When adding future milestones, use a clear status such as:
 - Preparing
 - Registered
 - Exam attempted — awaiting result
-- Passed — evidence pending
-
-Do not move a credential to **Completed certifications** until the exam has been passed and the result or certificate has been confirmed.
+- Passed — credential evidence pending
+- Completed — verified
 
 ## Add a new achievement
-
-Copy this template when a new milestone is earned:
 
 ```markdown
 ### [Achievement / Certification name]
@@ -62,8 +66,4 @@ Copy this template when a new milestone is earned:
 - **Description:** One or two factual sentences about the achievement.
 ```
 
-For a certification, include the credential verification URL if the issuer provides one. For awards, include a public-safe certificate or official evidence link where available.
-
----
-
-*Last reviewed: December 2026. This log is intentionally evidence-led and will be updated as new milestones are confirmed.*
+*Last reviewed: December 2026.*
