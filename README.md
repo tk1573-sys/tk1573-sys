@@ -1,16 +1,12 @@
 <!-- Profile README for @tk1573-sys. Public-safe: no personal phone number or private email. -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tk1573-sys/tk1573-sys/main/assets/thamizh-photo.webp" alt="Thamizamudhan K — professional portrait" width="190" />
-</p>
-
-<p align="center">
   <a href="https://tk1573-sys.github.io/thamizamudhan-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B3B70?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/thamizamudhan-k-a439141b1/"><img src="https://img.shields.io/badge/LINKEDIN-155E9A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/tk1573-sys?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
-<p align="center"><img src="assets/thamizh-hero.svg" alt="Engineering, Research and Education" width="100%" /></p>
+<p align="center"><img src="assets/thamizh-hero.svg" alt="Thamizamudhan K — blue and black profile banner with circular portrait" width="100%" /></p>
 
 <p align="center">
   <strong>Data Engineer</strong> &nbsp;•&nbsp; <strong>Incoming Assistant Professor</strong> &nbsp;•&nbsp; <strong>Generative AI PhD Researcher</strong>
@@ -33,7 +29,7 @@ I’m now bringing together **industry engineering, higher education and applied
 | **Undergraduate** | B.E., Electronics & Communication Engineering — Jerusalem Engineering College, Anna University (2020), CGPA **7.23/10** |
 | **Completed certification** | Microsoft GitHub Copilot Certification |
 
-## 🧭 Professional journey
+<div align="center">\n\n**DATA ENGINEERING** &nbsp; • &nbsp; **ACADEMIA** &nbsp; • &nbsp; **GENERATIVE AI**\n\n</div>\n\n## 🧭 Professional journey
 
 <details open>
 <summary><strong>Enterprise data engineering — TCS</strong></summary>
@@ -62,7 +58,7 @@ Preparing to join Dayananda Sagar University, Bengaluru, as an Assistant Profess
 Pursuing part-time doctoral research in Computer Science & Engineering, with a focus on Generative AI and human-centred intelligent systems.
 </details>
 
-## 🔬 Research interests
+<hr/>\n\n## 🔬 Research interests
 
 My evolving doctoral direction centres on **personalised, multimodal AI for assisted care**, especially systems that may support people with communication limitations. I am interested in combining wearable sensing, behavioural analytics, computer vision and speech-related cues to develop context-aware, privacy-conscious support systems.
 
@@ -81,7 +77,7 @@ My evolving doctoral direction centres on **personalised, multimodal AI for assi
 
 *Research outcomes and publications will be added when validated and available.*
 
-## 🛠️ Technical toolkit
+<hr/>\n\n## 🛠️ Technical toolkit
 
 | Domain | Technologies and capabilities |
 |---|---|
@@ -92,7 +88,7 @@ My evolving doctoral direction centres on **personalised, multimodal AI for assi
 | **AI & application development** | Generative AI, NLP, machine learning, explainable AI, FastAPI, Streamlit |
 | **Analytics & delivery** | Power BI, Tableau, Advanced Excel, Git, GitHub, GitHub Copilot, ServiceNow, Agile and SDLC |
 
-## 🚀 Selected projects
+<hr/>\n\n## 🚀 Selected projects
 
 A selection of engineering, productivity and applied AI work. Project descriptions reflect the current repository documentation; prototypes are not presented as production-validated systems.
 
@@ -115,7 +111,7 @@ A collaborative undergraduate project exploring automated classroom attendance u
 
 <sub>Collaborative team project. A separate public source repository or live demo is not currently available.</sub>
 
-## 🧑‍🏫 Teaching interests
+<hr/>\n\n## 🧑‍🏫 Teaching interests
 
 <p>
   <img src="https://img.shields.io/badge/SQL-0B3B70?style=for-the-badge&logo=postgresql&logoColor=white" />
