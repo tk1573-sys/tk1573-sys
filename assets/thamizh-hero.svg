@@ -1,38 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">Thamizamudhan K — Data Engineering, Academia and Generative AI Research</title>
-<desc id="desc">A professional static navy-blue profile banner featuring Thamizamudhan's portrait, AI neural-network motifs and academic book and university illustrations.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061326"/><stop offset=".58" stop-color="#0B2B50"/><stop offset="1" stop-color="#123F73"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#1D70C9" stop-opacity=".45"/><stop offset="1" stop-color="#07182D" stop-opacity="0"/></radialGradient>
- <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#93C5FD"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#BFDBFE" stroke-opacity=".07"/></pattern>
- <clipPath id="portraitClip"><circle cx="950" cy="245" r="166"/></clipPath>
-</defs>
-<rect width="1200" height="500" rx="28" fill="url(#bg)"/><rect width="1200" height="500" rx="28" fill="url(#grid)"/>
-<circle cx="960" cy="240" r="310" fill="url(#glow)"/>
-<g fill="none" stroke="#38BDF8" stroke-opacity=".45" stroke-width="2">
- <path d="M80 82L160 48L235 86L310 42L380 90L455 52L520 95L590 56"/>
- <path d="M160 48L180 132L235 86L270 158L310 42L365 175L455 52L490 150L520 95"/>
- <path d="M700 80h95l34-34h72M740 125h70l25-25h70"/>
- <circle cx="80" cy="82" r="4" fill="#60A5FA"/><circle cx="160" cy="48" r="4" fill="#60A5FA"/><circle cx="235" cy="86" r="4" fill="#60A5FA"/><circle cx="310" cy="42" r="4" fill="#60A5FA"/><circle cx="380" cy="90" r="4" fill="#60A5FA"/><circle cx="455" cy="52" r="4" fill="#60A5FA"/><circle cx="520" cy="95" r="4" fill="#60A5FA"/>
-</g>
-<g opacity=".55" fill="none" stroke="#60A5FA" stroke-width="2">
- <path d="M35 395h190v-75h-190zM55 320l75-55 75 55M75 395v-48h30v48M155 395v-48h30v48M125 320v-35"/>
- <path d="M280 420q70-85 140 0M295 420v-32q55-52 110 0v32M350 382v38M280 420h140"/>
- <path d="M55 435h470" stroke-opacity=".25"/>
-</g>
-<g font-family="Segoe UI,Arial,sans-serif">
- <text x="76" y="142" fill="#93C5FD" font-size="18" letter-spacing="5">ENGINEERING • RESEARCH • EDUCATION</text>
- <text x="72" y="228" fill="#F8FAFC" font-size="57" font-weight="700" letter-spacing="-1.2">THAMIZHAMUDHAN K</text>
- <rect x="76" y="252" width="490" height="4" rx="2" fill="#38BDF8"/>
- <text x="76" y="302" fill="#BFDBFE" font-size="22" font-weight="600">DATA ENGINEERING  •  ACADEMIA</text>
- <text x="76" y="338" fill="#BFDBFE" font-size="22" font-weight="600">GENERATIVE AI RESEARCH</text>
- <text x="76" y="385" fill="#E2E8F0" font-size="17">Building reliable data systems and human-centred AI</text>
- <text x="76" y="458" fill="#60A5FA" font-size="14" letter-spacing="3">SQL  ·  PYTHON  ·  ETL  ·  MULTIMODAL AI</text>
-</g>
-<circle cx="950" cy="245" r="181" fill="#07182D" stroke="url(#ring)" stroke-width="7" stroke-dasharray="860 280"><animate attributeName="stroke-dashoffset" values="0;-1140" dur="18s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="6;9;6" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="950" cy="245" r="170" fill="none" stroke="#BFDBFE" stroke-opacity=".65" stroke-width="1.5"/>
-<image href="https://raw.githubusercontent.com/tk1573-sys/tk1573-sys/main/assets/thamizh-photo.webp" x="784" y="79" width="332" height="332" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)"/>
-<circle cx="950" cy="245" r="188" fill="none" stroke="#60A5FA" stroke-width="2" stroke-dasharray="5 15" opacity=".8"><animate attributeName="stroke-dashoffset" values="0;80" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;.9;.35" dur="6s" repeatCount="indefinite"/></circle>
-<g fill="#93C5FD"><circle cx="786" cy="170" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="1118" cy="330" r="4"><animate attributeName="opacity" values="1;.25;1" dur="4.5s" repeatCount="indefinite"/></circle><circle cx="1085" cy="91" r="3"><animate attributeName="r" values="2;5;2" dur="4s" repeatCount="indefinite"/></circle></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Thamizamudhan K — Engineering, Research and Education</title><desc id="d">Navy blue technology banner with data, AI and academic network motifs.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061326"/><stop offset=".6" stop-color="#0B2B50"/><stop offset="1" stop-color="#123F73"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity=".09"/></pattern><radialGradient id="gl"><stop stop-color="#2563EB" stop-opacity=".35"/><stop offset="1" stop-color="#061326" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="360" rx="24" fill="url(#b)"/><rect width="1200" height="360" rx="24" fill="url(#g)"/><circle cx="970" cy="170" r="280" fill="url(#gl)"/>
+<g fill="none" stroke="#60A5FA" stroke-width="2" opacity=".55"><path d="M780 78l75-35 68 42 72-48 82 46 60-28M855 43l18 88 50-46 30 90 42-138 62 97 60-28"/><circle cx="780" cy="78" r="4" fill="#93C5FD"/><circle cx="855" cy="43" r="4" fill="#93C5FD"/><circle cx="923" cy="85" r="4" fill="#93C5FD"/><circle cx="995" cy="37" r="4" fill="#93C5FD"/><circle cx="1077" cy="83" r="4" fill="#93C5FD"/></g>
+<g fill="none" stroke="#38BDF8" stroke-width="3" opacity=".7"><path d="M860 255h90v-44h-90zM873 211l32-28 32 28M880 255v-25h18v25M916 255v-25h18v25"/><path d="M1010 250q50-70 100 0M1022 250v-28q38-36 76 0v28M1060 222v28M1008 250h104"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="76" y="88" fill="#93C5FD" font-size="17" letter-spacing="5">ENGINEERING  •  RESEARCH  •  EDUCATION</text><text x="72" y="168" fill="#F8FAFC" font-size="54" font-weight="700">THAMIZHAMUDHAN K</text><rect x="76" y="191" width="530" height="4" rx="2" fill="#38BDF8"/><text x="76" y="238" fill="#DBEAFE" font-size="22" font-weight="600">DATA ENGINEERING  |  ACADEMIA  |  GENERATIVE AI</text><text x="76" y="280" fill="#BFDBFE" font-size="18">Building reliable data systems and human-centred intelligent applications.</text><text x="76" y="323" fill="#60A5FA" font-size="14" letter-spacing="3">SQL  ·  PYTHON  ·  ETL  ·  MULTIMODAL AI</text></g></svg>
