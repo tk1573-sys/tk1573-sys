@@ -1,6 +1,6 @@
 <!--
   GitHub Profile README — @tk1573-sys
-  Theme: Burgundy / Midnight Navy / Electric Blue / Cyan / Silver
+  Theme: Midnight #10070C / Wine #190B12 / Burgundy #451126 / Rose #C77B9B / Ivory #F8F0F3
   Public-safe profile: personal phone number and private credentials intentionally omitted.
 -->
 
