@@ -68,10 +68,20 @@ A personal command-centre web application that organises career planning, learni
 
 **Technologies:** React, Vite, JavaScript and progressive web app patterns.
 
-### [Personal Analytics Tracker](https://github.com/tk1573-sys/tracker)
-A Python-based analytics project for working with structured personal data and producing summaries and reports.
+### [Thamizh Life Coach](https://github.com/tk1573-sys/thamizh-life-coach)
+A standalone Windows desktop productivity companion with scheduled reminders, a system-tray interface, voice interactions, an illustrated avatar and optional Gemini-powered coaching. It stores local profile and chat data with encryption; automatic sync requires a separately configured bridge.
 
-**Technologies:** Python, pandas, Excel reporting and data visualisation workflows.
+**Technologies:** Python, Windows desktop development, Gemini API, text-to-speech, encrypted local storage.
+
+### [PolicyX — Evidence-Grounded Policy Intelligence](https://github.com/tk1573-sys/policyx-global)
+A locally deployable proof of concept for government-finance policy workflows. It supports policy-document ingestion, OCR fallback, evidence-grounded Q&A, current/superseded document lineage, structured extraction, deterministic policy comparisons and human-reviewed policy-note drafting.
+
+**Technologies:** Python, FastAPI, SQLite, OCR, TF-IDF retrieval and optional LLM integration.
+
+### [Personal Analytics Tracker](https://github.com/tk1573-sys/tracker)
+A modular Python analytics platform that transforms structured tracking data into Excel dashboards and Power BI reporting assets, with configurable data processing and an AI-ready insights layer.
+
+**Technologies:** Python, pandas, XlsxWriter, PyYAML, Excel, Power BI and pytest.
 
 ### [Professional Portfolio](https://tk1573-sys.github.io/thamizamudhan-portfolio/)
 My portfolio bringing together professional experience, academic interests, selected projects and services.
