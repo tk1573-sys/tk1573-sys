@@ -1,23 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-labelledby="avatar-title avatar-desc">
-<title id="avatar-title">Illustrated avatar of Thamizamudhan K</title>
-<desc id="avatar-desc">A stylised portrait with dark hair, a trimmed beard and a blue shirt, framed by a burgundy technology-inspired circle.</desc>
-<defs>
- <linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070C"/><stop offset="1" stop-color="#451126"/></linearGradient>
- <linearGradient id="av-shirt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2878D7"/><stop offset="1" stop-color="#06469C"/></linearGradient>
- <linearGradient id="av-skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#D99069"/><stop offset="1" stop-color="#A95F45"/></linearGradient>
- <radialGradient id="av-glow"><stop stop-color="#C77B9B" stop-opacity=".32"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
-</defs>
-<circle cx="210" cy="210" r="205" fill="url(#av-bg)"/><circle cx="210" cy="210" r="188" fill="url(#av-glow)"/><circle cx="210" cy="210" r="190" fill="none" stroke="#E5B5C7" stroke-opacity=".75" stroke-width="3"/>
-<g stroke="#C77B9B" stroke-opacity=".5" fill="none"><path d="M35 110h54l18 18h35M315 85h34v40h36M35 300h45l20-20h32M330 320h30v-35h28"/><circle cx="89" cy="110" r="3" fill="#E5B5C7"/><circle cx="349" cy="85" r="3" fill="#E5B5C7"/><circle cx="80" cy="300" r="3" fill="#E5B5C7"/><circle cx="360" cy="320" r="3" fill="#E5B5C7"/></g>
-<path d="M72 402c10-72 62-111 138-111s128 39 138 111" fill="url(#av-shirt)" stroke="#153D75" stroke-width="3"/>
-<path d="M150 294l60 54 60-54-19-26h-82z" fill="#F0B18A"/><path d="M165 290l45 47 45-47-10-25h-70z" fill="#F8F0F3"/>
-<path d="M126 171c0-73 38-112 84-112s84 39 84 112v57c0 57-37 92-84 92s-84-35-84-92z" fill="url(#av-skin)"/>
-<path d="M124 180c-11-77 20-128 86-128 58 0 91 41 88 115-18-15-31-33-40-56-33 25-82 35-134 32z" fill="#171317"/>
-<path d="M124 159c10-42 27-67 57-79 33-14 70-7 94 15 17 15 25 37 26 65-17-12-30-29-38-50-34 29-81 43-139 49z" fill="#211A20"/>
-<path d="M128 170c-10 6-15 20-10 39 4 13 11 18 19 16M292 170c10 6 15 20 10 39-4 13-11 18-19 16" fill="#B96D51"/>
-<path d="M157 191q21-13 42 0M221 191q21-13 42 0" stroke="#35221F" stroke-width="7" stroke-linecap="round" fill="none"/>
-<ellipse cx="178" cy="205" rx="8" ry="5" fill="#241A19"/><ellipse cx="242" cy="205" rx="8" ry="5" fill="#241A19"/>
-<path d="M210 207l-12 43q12 10 24 0" fill="none" stroke="#8F4D3B" stroke-width="5" stroke-linecap="round"/><path d="M179 267q31 14 62 0" fill="none" stroke="#6F352F" stroke-width="5" stroke-linecap="round"/>
-<path d="M146 250q-3 41 28 59 17 10 36 10 20 0 38-10 31-18 27-59-14 22-35 25-31 9-59 0-22-5-35-25z" fill="#20191B"/>
-<path d="M72 402l68-80 70 45 70-45 68 80" fill="none" stroke="#8CB8F1" stroke-opacity=".45" stroke-width="4"/><path d="M140 322l70 45 70-45" fill="none" stroke="#0D3978" stroke-width="5"/>
-</svg>
+<title id="avatar-title">Illustrated avatar of Thamizamudhan K</title><desc id="avatar-desc">A stylised portrait with dark hair, a trimmed beard and a blue shirt, framed by a blue technology-inspired circle.</desc>
+<defs><linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111F"/><stop offset="1" stop-color="#123F73"/></linearGradient><linearGradient id="av-shirt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2878D7"/><stop offset="1" stop-color="#06469C"/></linearGradient><linearGradient id="av-skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#D99069"/><stop offset="1" stop-color="#A95F45"/></linearGradient><radialGradient id="av-glow"><stop stop-color="#60A5FA" stop-opacity=".34"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/></radialGradient></defs>
+<circle cx="210" cy="210" r="205" fill="url(#av-bg)"/><circle cx="210" cy="210" r="188" fill="url(#av-glow)"/><circle cx="210" cy="210" r="190" fill="none" stroke="#BFDBFE" stroke-opacity=".8" stroke-width="3"/>
+<g stroke="#60A5FA" stroke-opacity=".62" fill="none"><path d="M35 110h54l18 18h35M315 85h34v40h36M35 300h45l20-20h32M330 320h30v-35h28"/><circle cx="89" cy="110" r="3" fill="#BFDBFE"/><circle cx="349" cy="85" r="3" fill="#BFDBFE"/><circle cx="80" cy="300" r="3" fill="#BFDBFE"/><circle cx="360" cy="320" r="3" fill="#BFDBFE"/></g>
+<path d="M72 402c10-72 62-111 138-111s128 39 138 111" fill="url(#av-shirt)" stroke="#153D75" stroke-width="3"/><path d="M150 294l60 54 60-54-19-26h-82z" fill="#F0B18A"/><path d="M165 290l45 47 45-47-10-25h-70z" fill="#F8FAFC"/>
+<path d="M126 171c0-73 38-112 84-112s84 39 84 112v57c0 57-37 92-84 92s-84-35-84-92z" fill="url(#av-skin)"/><path d="M124 180c-11-77 20-128 86-128 58 0 91 41 88 115-18-15-31-33-40-56-33 25-82 35-134 32z" fill="#171317"/><path d="M124 159c10-42 27-67 57-79 33-14 70-7 94 15 17 15 25 37 26 65-17-12-30-29-38-50-34 29-81 43-139 49z" fill="#211A20"/><path d="M128 170c-10 6-15 20-10 39 4 13 11 18 19 16M292 170c10 6 15 20 10 39-4 13-11 18-19 16" fill="#B96D51"/><path d="M157 191q21-13 42 0M221 191q21-13 42 0" stroke="#35221F" stroke-width="7" stroke-linecap="round" fill="none"/><ellipse cx="178" cy="205" rx="8" ry="5" fill="#241A19"/><ellipse cx="242" cy="205" rx="8" ry="5" fill="#241A19"/><path d="M210 207l-12 43q12 10 24 0" fill="none" stroke="#8F4D3B" stroke-width="5" stroke-linecap="round"/><path d="M179 267q31 14 62 0" fill="none" stroke="#6F352F" stroke-width="5" stroke-linecap="round"/><path d="M146 250q-3 41 28 59 17 10 36 10 20 0 38-10 31-18 27-59-14 22-35 25-31 9-59 0-22-5-35-25z" fill="#20191B"/><path d="M72 402l68-80 70 45 70-45 68 80" fill="none" stroke="#8CB8F1" stroke-opacity=".55" stroke-width="4"/><path d="M140 322l70 45 70-45" fill="none" stroke="#0D3978" stroke-width="5"/></svg>
