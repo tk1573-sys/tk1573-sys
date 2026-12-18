@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<defs><style>.title{font:700 27px Segoe UI,Arial;fill:#f1f5f9}.sub{font:12px Segoe UI,Arial;fill:#9fb2ca;letter-spacing:2px}.label{font:700 11px Segoe UI,Arial;fill:#93a9c5;letter-spacing:1.4px}.value{font:700 25px Segoe UI,Arial;fill:#f8fafc}.small{font:11px Segoe UI,Arial;fill:#a9bad0}</style></defs>
+<rect width="1040" height="620" rx="22" fill="#07111f" stroke="#233954"/>
+<image href="https://avatars.githubusercontent.com/u/249441483?v=4" x="30" y="24" width="76" height="76"/>
+<text x="126" y="54" class="title">THAMIZAMUDHAN K</text><text x="126" y="79" class="sub">DATA ENGINEERING / GENERATIVE AI / ACADEMIA</text><text x="1010" y="45" text-anchor="end" class="small">DAILY AUTO-REFRESH ENABLED</text>
+<g fill="#0d1728" stroke="#263b59"><rect x="28" y="105" width="230" height="90" rx="15"/><rect x="274" y="105" width="230" height="90" rx="15"/><rect x="520" y="105" width="230" height="90" rx="15"/><rect x="766" y="105" width="246" height="90" rx="15"/></g>
+<g class="label"><text x="46" y="132">PUBLIC REPOSITORIES</text><text x="292" y="132">STARS</text><text x="538" y="132">FOLLOWERS</text><text x="784" y="132">CONTRIBUTIONS</text></g>
+<g class="value"><text x="46" y="170">Refreshing</text><text x="292" y="170">Refreshing</text><text x="538" y="170">Refreshing</text><text x="784" y="170">Refreshing</text></g>
+<rect x="28" y="215" width="984" height="210" rx="15" fill="#0d1728" stroke="#263b59"/><text x="48" y="244" class="label">CONTRIBUTION GRID · DAILY PUBLIC ACTIVITY</text>
+<g fill="#164e3a">\${Array.from({length:364},(_,i)=>'<rect x="'+(54+Math.floor(i/7)*14)+'" y="'+(265+(i%7)*14)+'" width="11" height="11" rx="2"/>').join("")}</g>
+<text x="48" y="407" class="small">Calendar and streak data populate on the first workflow run.</text>
+<rect x="28" y="445" width="600" height="150" rx="15" fill="#0d1728" stroke="#263b59"/><text x="48" y="475" class="label">LANGUAGE MIX · CODE BYTES</text><text x="48" y="510" class="small">Repository language statistics populate automatically.</text>
+<rect x="644" y="445" width="368" height="150" rx="15" fill="#0d1728" stroke="#263b59"/><text x="664" y="475" class="label">ACTIVITY SNAPSHOT</text><text x="664" y="510" class="small">Pull requests · issues · public commits</text><text x="664" y="535" class="small">Real public GitHub data; no invented totals.</text>
+<text x="28" y="612" class="small">Generated automatically · tk1573-sys</text></svg>
